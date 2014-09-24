@@ -1,4 +1,4 @@
-Latest deploy date is shown first. The number (without the hyphens) is the release directory name at our DigitalOcean host site. I think it's a timestamp yyyy-mm-dd-hh-mm-ss in GMT.
+Latest deploy date is shown first. The number (without the hyphens) is the release directory name at our DigitalOcean host site. I think it's a timestamp yyyy-mm-dd-hh-mm-ss in GMT (= PDT + 7h).
 
 * 2014-09-24-22-06-27 Mark
 * 2014-09-17-21-41-34 Mark?
