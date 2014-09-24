@@ -5,4 +5,4 @@ Latest deploy date is shown first. The number (without the hyphens) is the relea
 * 2014-09-12-04-52-56 Mark
 * 2014-09-12-03-22-07 Greg?
 
-I think it may be useful to show every deploy on this page, but only show important milestones on our [Releases page](/releases). BTW we are only saving the latest 3 deployments at DigitalOcean.
+I think it may be useful to show every deploy on this page, but only show important milestones on our [Releases page](/infocoop/releases). BTW we are only saving the latest 3 deployments at DigitalOcean.
