@@ -1,1 +1,1 @@
-Welcome to the infocoop wiki!
+Welcome to the infocoop wiki! Pages are linked from right menu =>
