@@ -1,8 +1,8 @@
 * **Date-time (GMT) Deployer | Latest commit**
 * 2014-09-24-22-06-27 Mark | Title = Info Co-op...
 * 2014-09-17-21-41-34 Mark | Changing app name...
-* 2014-09-12-04-52-56 Mark
-* 2014-09-12-03-22-07 Greg
+* 2014-09-12-04-52-56 Mark | Added forward_agent to cap
+* 2014-09-12-03-22-07 Greg | Touch readme for testing deploy
 
 Latest deploy is shown first. The number (without the hyphens) is the release directory name at our DigitalOcean host site. I think it's a timestamp yyyy-mm-dd-hh-mm-ss in GMT (= PDT + 7h).
 
