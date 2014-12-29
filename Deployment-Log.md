@@ -1,5 +1,6 @@
 * **Date-time (GMT) Deployer | Latest commit**
-* 2014-12-28-23-47-08 Mark | Upgrade capistrano requires this edit too.
+* 2014-12-28-23-47-08 Mark | Upgrade capistrano requires this edit too. [BTW back to ruby 2.1.2]
+* 2014-12-28-02-43-17 Mark | Upgrade ruby from 2.1.2 to 2.1.5 again.
 * 2014-12-28-02-33-02 Mark | Downgrade ruby from 2.1.5 back to 2.1.2...
 * 2014-12-19-00-51-47 Mark | Display posts with html sanitized;...
 * 2014-12-15-22-23-06 Mark | Two minor tweaks.
