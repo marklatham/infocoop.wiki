@@ -1,4 +1,5 @@
 * **Date-time (GMT) Deployer | Latest commit**
+* 2015-01-10-23-31-13 Mark | Move post action authorizations...
 * 2014-12-30-23-00-29 Greg | Upgrade rails to ruby 2.2.0
 * 2014-12-28-23-47-08 Mark | Upgrade capistrano requires this edit too.
 * 2014-12-28-02-43-17 Mark | Upgrade ruby from 2.1.2 to 2.1.5 again.
