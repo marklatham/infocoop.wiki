@@ -1,4 +1,5 @@
 * **Date-time (GMT) Deployer | Latest commit**
+* 2015-01-25-18-17-49 Mark | CSS tweaks.
 * 2015-01-23-22-00-08 Mark | Channel management coding and explanation.
 * 2015-01-10-23-31-13 Mark | Move post action authorizations...
 * 2014-12-30-23-00-29 Greg | Upgrade rails to ruby 2.2.0
