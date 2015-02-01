@@ -1,4 +1,5 @@
 * **Date-time (GMT) Deployer | Latest commit**
+* 2015-02-01-17-59-27 Mark | Recode votes tally routine...
 * 2015-01-26-04-38-44 Mark | Centre the Info Mall table on home page.
 * 2015-01-25-18-17-49 Mark | CSS tweaks.
 * 2015-01-23-22-00-08 Mark | Channel management coding and explanation.
